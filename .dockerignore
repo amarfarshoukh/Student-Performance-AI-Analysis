@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+*.csv
+*.db
+*.sqlite*
+data
+*.mp4
+*.pdf
+*.docx
+*.pptx
+__pycache__
+.venv

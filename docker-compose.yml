@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file: .env
+    volumes:
+      - ./data:/data:ro
+  auth:
+    build: .
+    command: python login_backend.py
+    ports:
+      - "5001:5001"
+    env_file: .env
+  frontend:
+    image: nginx:alpine
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html:ro
+      - ./main.html:/usr/share/nginx/html/main.html:ro
+      - ./logo.png:/usr/share/nginx/html/logo.png:ro
+    ports:
+      - "8080:80"

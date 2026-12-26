@@ -1,0 +1,18 @@
+# Local credentials and private datasets
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite*
+*.csv
+data/
+*.mp4
+!media/
+!media/demo.mp4
+*.pdf
+*.docx
+*.pptx
+__pycache__/
+*.pyc
+.venv/
+.vscode/
